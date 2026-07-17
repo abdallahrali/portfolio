@@ -70,7 +70,7 @@ const App = () => {
         <Experience />
         
         {/* Terminal Section */}
-        <section className={`bg-[#1b1b1b] ${theme.border} p-6 md:p-10 relative overflow-hidden mb-12 shadow-[8px_8px_0px_0px_#1b1b1b]`}>
+        {/* <section className={`bg-[#1b1b1b] ${theme.border} p-6 md:p-10 relative overflow-hidden mb-12 shadow-[8px_8px_0px_0px_#1b1b1b]`}>
           <div className="absolute top-0 right-0 w-64 h-64 bg-[#ccff00] opacity-10 rounded-full blur-3xl"></div>
           
           <div className="flex items-center gap-2 mb-6 border-b border-gray-700 pb-4">
@@ -78,9 +78,9 @@ const App = () => {
             <div className="w-3 h-3 rounded-full bg-[#ccff00] border border-black"></div>
             <div className="w-3 h-3 rounded-full bg-blue-400 border border-black"></div>
             <span className="font-mono text-xs text-gray-400 ml-4">init_connection.sh</span>
-          </div>
+          </div> */}
           
-          <pre className="font-mono text-sm md:text-base text-[#ccff00] overflow-x-auto"><code>
+          {/* <pre className="font-mono text-sm md:text-base text-[#ccff00] overflow-x-auto"><code>
 <span className="text-red-400">const</span> <span className="text-blue-300">Developer</span> = {'{'}
   name: <span className="text-gray-300">"{portfolioData.personalInfo.name}"</span>,
   status: <span className="text-gray-300">"Available for new projects"</span>,
@@ -92,8 +92,8 @@ const App = () => {
 {'}'};
 
 Developer.execute();
-          </code></pre>
-        </section>
+          </code></pre> */}
+        {/* </section> */}
       </main>
 
       <Footer />
