@@ -6,14 +6,16 @@ import { theme, gridBackground } from '../theme';
 const ProjectDetail = ({ project, setSelectedProject }) => {
   return (
     <div className={`min-h-screen ${theme.bg} ${theme.text} font-sans`} style={gridBackground}>
-      <header className={`fixed top-0 w-full ${theme.bg} ${theme.border} z-50 px-4 md:px-8 py-4 flex justify-between items-center`}>
-        <div className="font-black text-xl md:text-2xl tracking-tighter uppercase">{portfolioData.personalInfo.alias}</div>
-        <button 
-          onClick={() => setSelectedProject(null)}
-          className={`${theme.accent} ${theme.border} ${theme.shadow} ${theme.hover} ${theme.active} px-4 py-2 font-bold uppercase text-sm flex items-center gap-2`}
-        >
-          <ArrowLeft size={18} /> BACK_TO_SYSTEM
-        </button>
+      <header className={`fixed top-0 w-full ${theme.bg} border-b-[3px] border-[#1b1b1b] z-50 flex justify-center`}>
+        <div className="w-full max-w-5xl px-4 md:px-8 py-4 flex justify-between items-center">
+          <div className="font-black text-xl md:text-2xl tracking-tighter uppercase">{portfolioData.personalInfo.alias}</div>
+          <button 
+            onClick={() => setSelectedProject(null)}
+            className={`${theme.accent} ${theme.border} ${theme.shadow} ${theme.hover} ${theme.active} px-4 py-2 font-bold uppercase text-sm flex items-center gap-2`}
+          >
+            <ArrowLeft size={18} /> BACK TO PROJECTS
+          </button>
+        </div>
       </header>
 
       <main className="pt-32 pb-20 px-4 md:px-8 max-w-5xl mx-auto">
@@ -33,11 +35,11 @@ const ProjectDetail = ({ project, setSelectedProject }) => {
             <a href={project.repo} target="_blank" rel="noopener noreferrer" className={`flex items-center gap-2 px-5 py-3 ${theme.surface} ${theme.border} font-bold uppercase tracking-wider text-sm ${theme.hover}`}>
               <Github size={18} /> SOURCE_CODE
             </a>
-            {project.link && (
+            {/* {project.link && (
               <a href={project.link} target="_blank" rel="noopener noreferrer" className={`flex items-center gap-2 px-5 py-3 ${theme.accent} ${theme.border} font-bold uppercase tracking-wider text-sm ${theme.hover}`}>
                 <ArrowUpRight size={18} /> DEPLOYMENT
               </a>
-            )}
+            )} */}
           </div>
 
           <div className="flex flex-wrap gap-2 relative z-10">
@@ -77,7 +79,7 @@ const ProjectDetail = ({ project, setSelectedProject }) => {
             </div>
           </section>
 
-          <section className="grid md:grid-cols-2 gap-8">
+          <section>
             <div>
               <h2 className="text-xl font-black uppercase tracking-tighter mb-4 flex items-center gap-3">
                 <span className={`w-3 h-3 bg-red-500 border-[2px] border-[#1b1b1b] inline-block`}></span>
@@ -85,15 +87,6 @@ const ProjectDetail = ({ project, setSelectedProject }) => {
               </h2>
               <div className={`${theme.surface} ${theme.border} p-6 h-full shadow-[4px_4px_0px_0px_#1b1b1b]`}>
                 <p className="text-lg">{project.details.objective}</p>
-              </div>
-            </div>
-            <div>
-              <h2 className="text-xl font-black uppercase tracking-tighter mb-4 flex items-center gap-3">
-                <span className={`w-3 h-3 bg-blue-400 border-[2px] border-[#1b1b1b] inline-block`}></span>
-                LEARNING GOALS
-              </h2>
-              <div className={`${theme.surface} ${theme.border} p-6 h-full shadow-[4px_4px_0px_0px_#1b1b1b]`}>
-                <p className="text-lg">{project.details.learningGoals}</p>
               </div>
             </div>
           </section>

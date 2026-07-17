@@ -4,6 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "build:cv": "bash scripts/build-cv.sh",
+    "predev": "npm run build:cv",
+    "prebuild": "npm run build:cv",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
