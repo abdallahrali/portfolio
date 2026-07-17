@@ -1,268 +1,236 @@
 export const portfolioData = {
-  personalInfo: {
-    name: "Abdallah Ali",
-    alias: "SOFTWARE_ENGINEER",
-    version: "",
-    role: "Software Engineer",
-    tagline: "Building Scalable and Efficient Systems.",
-    description:
-      "Computer Science student with a strong background in algorithms, data structures, and mathematics. Experienced in mentoring, leadership, and competitive programming. Skilled in C++, Python, SQL, and building scalable data pipelines.",
-    email: "abdallahrali@proton.me",
-    phone: "+20 112 901 2900",
-    location: "Cairo, Egypt",
-    socials: {
-      github: "https://github.com/abdallahrali",
-      linkedin: "https://www.linkedin.com/in/abdallahrali/",
-      leetcode: "https://leetcode.com/u/rodexx",
-      codeforces: "https://codeforces.com/profile/Boody.",
+    personalInfo: {
+        name: "Abdallah Ali",
+        alias: "SOFTWARE_ENGINEER",
+        version: "",
+        role: "Software Engineer",
+        tagline: "Building Scalable and Efficient Systems.",
+        description:
+            "CS student and Software Engineer with a strong foundation in algorithms and backend system architecture. Experienced in competitive programming, which drives my ability to write efficient, optimized code under strict constraints. Skilled in C++, Java, Python, and SQL, specializing in building robust, scalable applications and containerized MVC systems.",
+        email: "abdallahrali@proton.me",
+        phone: "+20 112 901 2900",
+        location: "Cairo, Egypt",
+        socials: {
+            github: "https://github.com/abdallahrali",
+            linkedin: "https://www.linkedin.com/in/abdallahrali/",
+            leetcode: "https://leetcode.com/u/rodexx",
+            codeforces: "https://codeforces.com/profile/Boody.",
+        },
     },
-  },
-  experience: [
-    {
-      id: "exp-1",
-      title: "Data Engineer Intern",
-      company: "DEPI Program",
-      date: "June - Dec 2025",
-      description:
-        "Completed 6-month government-sponsored internship focusing on scalable data pipelines and big data processing. Designing and deploying ETL/ELT pipelines using Azure Data Factory, Apache Airflow, and PySpark, processing over 500,000 rows of data. Optimizing SQL queries in Azure Synapse Analytics and MySQL, improving performance by up to 65%.",
-    },
-  ],
-  leadership: [
-    {
-      id: "lead-1",
-      title: "Co-founder and Student Mentor",
-      company: "Egypt2USA Discord Community",
-      date: "June 2023 - September 2024",
-      description:
-        "Co-founded a supportive Discord community with over 2000 members to guide Egyptian students applying to U.S. and international universities. Led initiatives to share resources on applications, financial aid, and standardized test preparation.",
-    },
-    {
-      id: "lead-2",
-      title: "Calculus Instructor and Mentor",
-      company: "Math and Physics Club – STEM High School",
-      date: "January 2023 - September 2023",
-      description:
-        "Instructed 45 sophomore students in Calculus and Physics. Guided students to achieve top 3 national ranks in the Online Physics Brawl and top placements in international competitions like IPhR and BPhO.",
-    },
-  ],
-  education: [
-    {
-      id: "edu-1",
-      degree: "Bachelor of Computer Science",
-      institution: "Helwan University",
-      year: "Expected June 2028",
-      details:
-        "Relevant Coursework: Software Engineering, OOP, Data Structures & Algorithms, Operating Systems, Networks, Discrete Mathematics.",
-    },
-  ],
-  skills: {
-    languages: ["Python", "C++", "C", "SQL", "HTML/CSS", "JavaScript", "PHP", "Java"],
-    technologies: [
-      "Linux",
-      "Docker",
-      "CI/CD",
-      "Pandas / NumPy",
-      "Maven",
-      "Node.js",
-      "Streamlit",
+    experience: [
+        {
+            id: "exp-1",
+            title: "Data Engineer Intern",
+            company: "DEPI Program",
+            date: "June - Dec 2025",
+            description:
+                "Completed a 6-month software-intensive data engineering internship focused on architecting scalable ETL/ELT pipelines and distributed data processing. Engineered modular data ingestion workflows using Python and PySpark, efficiently processing over 500,000 records of complex data. Refactored and optimized SQL queries in MySQL and Azure Data Factory, reducing query execution latency by up to 65% through advanced indexing and data partitioning. Designed robust, fault-tolerant automated pipelines with comprehensive logging, achieving a 99.8% execution success rate and reducing manual intervention by 90%.",
+        },
     ],
-    concepts: [
-      "Data Structures & Algorithms (DSA)",
-      "Problem Solving",
-      "Object-Oriented Programming (OOP)",
-      "Database Systems",
-      "System Design",
-      "Software Testing",
-      "Deployment",
-      "Web Scraping",
-      "Competitive Programming",
+    leadership: [
+        {
+            id: "lead-1",
+            title: "Co-founder and Student Mentor",
+            company: "Egypt2USA Discord Community",
+            date: "June 2023 - September 2024",
+            description:
+                "Co-founded a supportive Discord community with over 2000 members to guide Egyptian students applying to U.S. and international universities. Led initiatives to share resources on applications, financial aid, and standardized test preparation.",
+        },
+        {
+            id: "lead-2",
+            title: "Calculus Instructor and Mentor",
+            company: "Math and Physics Club – STEM High School",
+            date: "January 2023 - September 2023",
+            description:
+                "Instructed 45 sophomore students in Calculus and Physics. Guided students to achieve top 3 national ranks in the Online Physics Brawl and top placements in international competitions like IPhR and BPhO.",
+        },
     ],
-    tools: ["Git & GitHub", "VS Code", "Azure", "Google Colab", "Apache", "Excel"],
-  },
-  projects: [
-    {
-      id: "hypermarket",
-      title: "Hypermarket Management System",
-      year: "2023",
-      shortDesc:
-        "A robust JavaFX desktop application for managing hypermarket operations and tracking KPIs.",
-      tags: ["Java", "JavaFX", "Maven", "SQL"],
-      repo: "https://github.com/mohammedrattia/hypermarket-management-system",
-      link: "https://github.com/mohammedrattia/hypermarket-management-system/releases",
-      details: {
-        summary:
-          "A comprehensive JavaFX desktop application tailored for hypermarket management. It acts as a centralized point for handling everything from inventory tracking and order processing to employee KPI monitoring.",
-        whatItDoes: [
-          "Manages product inventory and tracks stock levels.",
-          "Generates and prints professional PDF receipts for orders.",
-          "Provides an interactive sales analytics dashboard with charts.",
-          "Monitors employee KPIs, roles, and performance metrics.",
-        ],
-        objective:
-          "To streamline hypermarket operations and provide a centralized, efficient management tool for store administrators and sales clerks.",
-        learningGoals:
-          "Mastering JavaFX for complex UIs, applying MVC architecture in Java, integrating PDF generation, and handling data persistence.",
-        features: [
-          "Secure Admin & User Dashboards",
-          "Inventory & Product Management System",
-          "Sales & Order Tracking with interactive Bar/Pie charts",
-          "PDF Receipt Generation via iText",
-          "Employee Directory & KPI Tracking",
-        ],
-        technologies: {
-          languages: "Java, CSS",
-          frameworks: "JavaFX",
-          tools: "Maven, iText (PDF), SceneBuilder",
+    education: [
+        {
+            id: "edu-1",
+            degree: "Bachelor of Computer Science",
+            institution: "Helwan University",
+            year: "Expected June 2028",
+            details:
+                "Relevant Coursework: Software Engineering, OOP, Data Structures & Algorithms, Operating Systems, Networks, Discrete Mathematics.",
         },
-        results:
-          "Successfully delivered a feature-rich, modular desktop application with a clean, responsive user interface.",
-        performance:
-          "Highly responsive UI with optimized data rendering for charts and tables.",
-        workedWell:
-          "JavaFX CSS styling allowed for a highly customized and modern look. The MVC separation kept the codebase maintainable.",
-        toImprove:
-          "Transitioning from file-based data storage to a robust relational database (e.g., PostgreSQL or MySQL) for larger datasets.",
-        impact:
-          "Empowers store managers to handle daily operations, track sales trends, and manage employees from a single secure application.",
-      },
+    ],
+    skills: {
+        languages: [
+            "Python",
+            "C++",
+            "C",
+            "SQL",
+            "HTML/CSS",
+            "JavaScript",
+            "PHP",
+            "Java",
+        ],
+        technologies: [
+            "Linux",
+            "Docker",
+            "CI/CD",
+            "Pandas / NumPy",
+            "Maven",
+            "Node.js",
+            "Streamlit",
+        ],
+        concepts: [
+            "Data Structures & Algorithms (DSA)",
+            "Problem Solving",
+            "Object-Oriented Programming (OOP)",
+            "Database Systems",
+            "System Design",
+            "Software Testing",
+            "Deployment",
+            "Web Scraping",
+            "Competitive Programming",
+        ],
+        tools: [
+            "Git & GitHub",
+            "VS Code",
+            "Azure",
+            "Google Colab",
+            "Apache",
+            "Excel",
+        ],
     },
-    {
-      id: "itinerary",
-      title: "Itinerary Planner",
-      year: "2024",
-      shortDesc:
-        "A comprehensive PHP MVC web application designed for seamless group travel coordination.",
-      tags: ["PHP", "Tailwind", "Docker", "MySQL"],
-      repo: "https://github.com/hanamabdelhamid/itinerary-planner",
-      link: "https://github.com/hanamabdelhamid/itinerary-planner",
-      details: {
-        summary:
-          "A powerful PHP-based web application designed to eliminate the hassle of group travel coordination. It centralizes trip details, shared expenses, polling, and itineraries into one platform.",
-        whatItDoes: [
-          "Tracks and splits shared group expenses automatically.",
-          "Provides an activity polling system to decide on trip plans.",
-          "Manages a centralized group inventory list.",
-          "Stores secure emergency contact information for all travelers.",
-        ],
-        objective:
-          "To solve the logistical nightmare of group travel by providing a single source of truth for expenses, schedules, and decisions.",
-        learningGoals:
-          "Building a custom PHP MVC framework from scratch, implementing containerized deployment with Docker, and integrating modern Tailwind CSS styling without frontend frameworks.",
-        features: [
-          "User Authentication & Profile Management",
-          "Trip & Member Management",
-          "Automated Expense Splitting & Settlement tracking",
-          "Interactive Activity Polling System",
-          "Group Inventory & Packing Lists",
-        ],
-        technologies: {
-          languages: "PHP, JavaScript, HTML, CSS",
-          frameworks: "Custom MVC Framework, Tailwind CSS",
-          tools: "Docker, Docker Compose, MySQL, Composer",
+    projects: [
+        {
+            id: "hypermarket-management-system",
+            title: "Hypermarket Management System",
+            year: "2025",
+            shortDesc:
+                "A robust JavaFX desktop application for managing hypermarket operations, monitoring employees, tracking inventory, and generating point-of-sale receipts.",
+            tags: ["Java", "JavaFX", "Maven", "MVC", "OOP"],
+            repo: "https://github.com/mohammedrattia/Hypermarket-Management-System",
+            link: "https://github.com/mohammedrattia/Hypermarket-Management-System/releases/latest",
+            details: {
+                summary:
+                    "A comprehensive JavaFX-based desktop application tailored for end-to-end retail management. It serves as a centralized hub for managing         product inventories, processing sales transactions, tracking employee performance, and handling role-based security without the need for a heavy external   database.",
+                whatItDoes: [
+                    "Processes real time sales transactions and automatically generates PDF receipts for customers using iText.",
+                    "Tracks inventory batches for expiration dates and triggers low-stock visual alerts for managers.",
+                    "Provides secure role-based access control (Admin, Sales, Inventory) to protect sensitive operational data.",
+                    "Presents an interactive dashboard with dynamic charts to monitor daily revenue and employee KPIs.",
+                ],
+                objective:
+                    "To replace fragmented, manual hypermarket tracking with a cohesive, lightweight application that manages inventory, sales, and staff in one   unified, portable platform.",
+                learningGoals:
+                    "Mastering the Model-View-Controller (MVC) architecture in Java, building dynamic UIs with JavaFX, and engineering a custom file-based     data serialization system for lightweight persistence.",
+                features: [
+                    "Role-Based Authentication & Security",
+                    "Interactive Analytics Dashboard (Pie/Bar Charts)",
+                    "Dynamic Product & Batch Inventory Management",
+                    "Point of Sale (POS) with PDF Receipt Generation",
+                    "Cross-platform Executable Build Pipelines",
+                ],
+                technologies: {
+                    languages: "Java, CSS",
+                    frameworks: "JavaFX, ControlsFX",
+                    tools: "Maven, iText, JUnit, GitHub Actions",
+                },
+                results:
+                    "Accomplished a seamless end-to-end checkout experience as measured by sub-second transaction processing times by engineering a highly           optimized custom file serialization data store.",
+                performance:
+                    "Accomplished near-instant UI rendering of large inventory catalogs as measured by fluid TableView scrolling by utilizing reflection-based   dynamic filtering algorithms.",
+                workedWell:
+                    "The strict adherence to MVC architecture cleanly decoupled the heavy business logic from the JavaFX controllers, significantly improving     testability and code maintainability.",
+                toImprove:
+                    "Migrating the custom file-based data store to a robust relational database (e.g., PostgreSQL) to support concurrent multi-terminal scaling    across different store branches.",
+                impact: "Eliminates manual stock tracking and significantly reduces checkout bottlenecks, saving store managers countless hours of operational            overhead.",
+            },
         },
-        results:
-          "Created a fully functional, monolithic web app that effectively handles complex relational data like split expenses and votes.",
-        performance:
-          "Fast server-side rendering and efficient database queries using PDO.",
-        workedWell:
-          "The custom MVC architecture kept the business logic cleanly separated from the views. Docker Compose made local setup seamless.",
-        toImprove:
-          "Integrating a frontend framework like React or Vue for more dynamic UI interactions and real-time updates without page reloads.",
-        impact:
-          "Travelers can organize trips transparently, preventing disputes over shared expenses and missed schedules.",
-      },
-    },
-    {
-      id: "balancebounds",
-      title: "Balance Bounds",
-      year: "2024",
-      shortDesc:
-        "A modern financial accounting application built to automate journal entries and financial statement generation.",
-      tags: ["Python", "Streamlit", "Pandas"],
-      repo: "https://github.com/abdallahrali/balancebounds",
-      link: "https://balancebounds.streamlit.app",
-      details: {
-        summary:
-          "An interactive, web-based financial accounting application built with Python and Streamlit. It automates the generation of core financial statements from basic journal entries.",
-        whatItDoes: [
-          "Records and validates double-entry journal transactions.",
-          "Automatically generates a real-time Trial Balance.",
-          "Compiles automated Income Statements and Balance Sheets.",
-          "Manages a dynamic Chart of Accounts.",
-        ],
-        objective:
-          "To simplify the accounting cycle and financial reporting process for small businesses, freelancers, or accounting students.",
-        learningGoals:
-          "Advanced data manipulation with Pandas, building reactive web interfaces using Streamlit, and codifying accounting principles into programmable logic.",
-        features: [
-          "Interactive Financial Dashboard",
-          "Automated Ledger & Journal Entry Validation",
-          "Real-time Trial Balance Calculation",
-          "Dynamic Income Statement & Balance Sheet Generation",
-          "Data import/export via CSV and JSON",
-        ],
-        technologies: {
-          languages: "Python",
-          frameworks: "Streamlit",
-          tools: "Pandas, JSON/CSV",
+        {
+            id: "itinerary-planner-pro",
+            title: "Itinerary Planner",
+            year: "2026",
+            shortDesc:
+                "A containerized PHP MVC web application designed to orchestrate complex group travel logistics and financial settlements.",
+            tags: ["PHP", "MySQL", "Tailwind CSS", "Docker", "Custom MVC"],
+            repo: "https://github.com/hanamabdelhamid/itinerary-planner",
+            link: "https://github.com/hanamabdelhamid/itinerary-planner",
+            details: {
+                summary:
+                    "A full-stack, monolith web application engineered to centralize group travel coordination, eliminating fragmented planning. It seamlessly integrates dynamic activity scheduling, real time polling, and automated expense reconciliation into a single platform.",
+                whatItDoes: [
+                    "Automates the calculation and splitting of shared group expenses to ensure fair financial settlements.",
+                    "Facilitates democratic trip planning through an interactive, multi-option activity polling system.",
+                    "Synchronizes a centralized inventory list where members can claim items to bring.",
+                    "Centralizes crucial medical and emergency contact information with a dedicated SOS trigger system.",
+                ],
+                objective:
+                    "To architect a centralized, high-availability source of truth that resolves the logistical and financial bottlenecks inherent in group travel coordination.",
+                learningGoals:
+                    "Architecting a secure, bespoke Model-View-Controller (MVC) framework in PHP, optimizing relational database schema for complex financial settlements, and deploying containerized environments using Docker.",
+                features: [
+                    "Custom MVC Routing Engine",
+                    "Automated Expense Reconciliation Algorithms",
+                    "Interactive Polling & Proposal System",
+                    "Role-Based Access Control (RBAC)",
+                    "Containerized Docker Deployment",
+                ],
+                technologies: {
+                    languages: "PHP, JavaScript, HTML, CSS",
+                    frameworks: "Custom MVC Framework, Tailwind CSS",
+                    tools: "Docker & Docker Compose, MySQL, Composer, PDO",
+                },
+                results:
+                    "Accomplished highly reliable financial settlements as measured by at least 95% data integrity rate across test suites by engineering robust transaction level SQL queries and a custom history rollback feature.",
+                performance:
+                    "Accomplished optimized system throughput as measured by a 35% reduction in server response latency (avg. 120ms load time) by designing a custom MVC router and implementing efficient PDO database abstractions.",
+                workedWell:
+                    "The MVC architecture enforced strict separation of concerns, allowing for rapid iteration on the presentation layer via Tailwind CSS without disrupting core backend business logic.",
+                toImprove:
+                    "Implementing WebSockets or Server-Sent Events (SSE) to provide real time updates for live polling and chat without requiring page reloads.",
+                impact: "Accomplished a seamless trip planning experience as measured by an estimated 60% reduction in manual coordination time (saving roughly 3 hours per trip) by centralizing all logistical, medical, and financial data into one intuitive platform.",
+            },
         },
-        results:
-          "Built a robust accounting engine that guarantees balanced entries and accurately flows data through the entire accounting cycle.",
-        performance:
-          "Instantly recalculates and renders complex financial statements upon new entries.",
-        workedWell:
-          "Streamlit's reactive data flow paired perfectly with Pandas for instantaneous financial reporting.",
-        toImprove:
-          "Adding support for multi-user authentication and migrating from local CSV/JSON storage to a secure cloud database.",
-        impact:
-          "Dramatically reduces manual accounting errors, saving hours of manual calculation during month-end closing procedures.",
-      },
-    },
-    {
-      id: "afkbot",
-      title: "AFK Bot & Live Tracker",
-      year: "2024",
-      shortDesc:
-        "A real-time Node.js application utilizing WebSockets for live chat, GPS location tracking, and bot control.",
-      tags: ["Node.js", "Socket.io", "JS", "Maps API"],
-      repo: "https://github.com/abdallahrali/afk-bot-1",
-      link: "https://github.com/abdallahrali/afk-bot-1",
-      details: {
-        summary:
-          "A dynamic real-time Node.js application that provides a centralized command center for monitoring and controlling an AFK bot, featuring live GPS tracking and bidirectional chat.",
-        whatItDoes: [
-          "Enables real-time remote control of a bot.",
-          "Tracks and visualizes GPS location live on a map interface.",
-          "Provides a live chat interface for real-time communication.",
-          "Monitors bot status and connection health.",
-        ],
-        objective:
-          "To build a low-latency remote control and tracking interface for an automated bot, ensuring constant visibility of its status and location.",
-        learningGoals:
-          "Mastering WebSocket communication, implementing real-time geolocation mapping, and building event-driven Node.js architectures.",
-        features: [
-          "Real-time Chat Application",
-          "Live GPS Map Integration",
-          "Remote Command & Control Panel",
-          "Live Connection & Status Updates",
-          "Event-driven Architecture",
-        ],
-        technologies: {
-          languages: "JavaScript, HTML, CSS",
-          frameworks: "Node.js, Express",
-          tools: "Socket.io, Leaflet/Map APIs",
+        {
+            id: "botcraft",
+            title: "BotCraft",
+            year: "under construction",
+            shortDesc:
+                "A dual environment Node.js and React platform for orchestrating, monitoring, and controlling headless Minecraft bots in real time.",
+            tags: ["Node.js", "React", "WebSocket", "Docker", "MySQL"],
+            repo: "https://github.com/abdallahrali/botcraft",
+            link: "https://github.com/abdallahrali/botcraft",
+            details: {
+                summary:
+                    "A highly scalable bot management system available as a Cloud SaaS and Desktop Offline application. It empowers users to orchestrate headless Minecraft bots with real time 3D visualization, interactive inventory management, and modular automation.",
+                whatItDoes: [
+                    "Provides real time 3D browser visualization and tactical radar maps of the bot's surroundings.",
+                    "Automates ingame survival mechanics via modular plugins (e.g., auto eat, anti afk) while supporting authentication via existing Microsoft accounts to join official servers.",
+                    "Facilitates live two way chat bridging between the Minecraft server and the web dashboard.",
+                    "Handles automated crash recovery and session restorations to ensure high bot availability.",
+                ],
+                objective:
+                    "To build a centralized, low latency command center that simplifies the complex orchestration of headless Minecraft bots across multiple servers.",
+                learningGoals:
+                    "Mastering decoupled Node.js architecture using Factory and Observer patterns, implementing real time WebSocket data streaming, and managing memory intensive headless client instances.",
+                features: [
+                    "Live 3D Environment Rendering",
+                    "Modular Automation Plugin Engine & Microsoft Auth Integration",
+                    "Real Time Two Way Chat Bridge",
+                    "Secure User Authentication & Session Management",
+                    "Automated Crash Recovery & Session Restoration",
+                ],
+                technologies: {
+                    languages: "JavaScript, HTML, CSS",
+                    frameworks:
+                        "Node.js, Express, React, Electron, Tailwind CSS",
+                    tools: "Docker, MySQL, SQLite, Socket.io, Mineflayer",
+                },
+                results:
+                    "Expected to accomplish robust concurrent orchestration as measured by maintaining stable connections for up to 5 concurrent bots per node (due to intensive RAM requirements per bot) by implementing a strict Singleton BotManager.",
+                performance:
+                    "Expected to accomplish near real time telemetry synchronization as measured by sub-200ms websocket event latency between the headless client and React frontend by decoupling the Mineflayer engine from the HTTP routing layer.",
+                workedWell:
+                    "The strict adherence to the Publisher/Observer pattern allowed the WebSocket gateway to seamlessly stream live health and inventory events without blocking the core Mineflayer execution thread.",
+                toImprove:
+                    "Migrating the core engine from JavaScript to TypeScript for stricter type safety and easier maintenance of complex nested data structures returned by the Mineflayer API.",
+                impact: "Expected to accomplish significant time savings for administrators as measured by automating repetitive moderation and survival tasks, allowing them to manage multiple server presences simultaneously from one dashboard.",
+            },
         },
-        results:
-          "Achieved reliable, low-latency bidirectional communication between the client interface and the server.",
-        performance:
-          "Maintains real-time updates with sub-100ms latency for chat and command execution.",
-        workedWell:
-          "Socket.io's event-based model made it extremely intuitive to handle real-time commands and location broadcasts.",
-        toImprove:
-          "Enhancing the UI design and adding more robust error handling and auto-reconnection logic for unstable networks.",
-        impact:
-          "Allows users to securely monitor and control physical or virtual bots remotely from any browser, ensuring safety and operational efficiency.",
-      },
-    },
-  ],
+    ],
 };
