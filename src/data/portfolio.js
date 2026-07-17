@@ -2,12 +2,13 @@ export const portfolioData = {
   personalInfo: {
     name: "Abdallah Ali",
     alias: "SOFTWARE_ENGINEER",
-    version: "v2.0.24",
-    role: "Full-Stack Engineer & Data Engineer",
-    tagline: "Building Scalable Systems with Raw Power.",
+    version: "",
+    role: "Software Engineer",
+    tagline: "Building Scalable and Efficient Systems.",
     description:
       "Computer Science student with a strong background in algorithms, data structures, and mathematics. Experienced in mentoring, leadership, and competitive programming. Skilled in C++, Python, SQL, and building scalable data pipelines.",
     email: "abdallahrali@proton.me",
+    phone: "+20 112 901 2900",
     location: "Cairo, Egypt",
     socials: {
       github: "https://github.com/abdallahrali",
@@ -21,12 +22,14 @@ export const portfolioData = {
       id: "exp-1",
       title: "Data Engineer Intern",
       company: "DEPI Program",
-      date: "June 2025 - Present",
+      date: "June - Dec 2025",
       description:
-        "Ongoing 6-month government-sponsored internship focusing on scalable data pipelines and big data processing. Designing and deploying ETL/ELT pipelines using Azure Data Factory, Apache Airflow, and PySpark, processing over 500,000 rows of data. Optimizing SQL queries in Azure Synapse Analytics and MySQL, improving performance by up to 65%.",
+        "Completed 6-month government-sponsored internship focusing on scalable data pipelines and big data processing. Designing and deploying ETL/ELT pipelines using Azure Data Factory, Apache Airflow, and PySpark, processing over 500,000 rows of data. Optimizing SQL queries in Azure Synapse Analytics and MySQL, improving performance by up to 65%.",
     },
+  ],
+  leadership: [
     {
-      id: "exp-2",
+      id: "lead-1",
       title: "Co-founder and Student Mentor",
       company: "Egypt2USA Discord Community",
       date: "June 2023 - September 2024",
@@ -34,7 +37,7 @@ export const portfolioData = {
         "Co-founded a supportive Discord community with over 2000 members to guide Egyptian students applying to U.S. and international universities. Led initiatives to share resources on applications, financial aid, and standardized test preparation.",
     },
     {
-      id: "exp-3",
+      id: "lead-2",
       title: "Calculus Instructor and Mentor",
       company: "Math and Physics Club – STEM High School",
       date: "January 2023 - September 2023",
@@ -49,37 +52,32 @@ export const portfolioData = {
       institution: "Helwan University",
       year: "Expected June 2028",
       details:
-        "Relevant Coursework: Computing in C, Data Structures, Statistics and Applications, Discrete Mathematics.",
+        "Relevant Coursework: Software Engineering, OOP, Data Structures & Algorithms, Operating Systems, Networks, Discrete Mathematics.",
     },
   ],
   skills: {
-    frontend: [
-      "TypeScript / JavaScript",
-      "React / Next.js",
-      "Tailwind CSS",
-      "HTML/CSS",
-      "JavaFX",
+    languages: ["Python", "C++", "C", "SQL", "HTML/CSS", "JavaScript", "PHP", "Java"],
+    technologies: [
+      "Linux",
+      "Docker",
+      "CI/CD",
+      "Pandas / NumPy",
+      "Maven",
+      "Node.js",
       "Streamlit",
     ],
-    backend: [
-      "Node.js / Express",
-      "Python",
-      "PHP / Custom MVC",
-      "Java",
-      "Socket.io",
-      "C++ / C",
+    concepts: [
+      "Data Structures & Algorithms (DSA)",
+      "Problem Solving",
+      "Object-Oriented Programming (OOP)",
+      "Database Systems",
+      "System Design",
+      "Software Testing",
+      "Deployment",
+      "Web Scraping",
+      "Competitive Programming",
     ],
-    databaseTools: [
-      "MySQL",
-      "PostgreSQL",
-      "Azure Data Factory",
-      "Apache Airflow",
-      "PySpark",
-      "Azure Synapse Analytics",
-      "Docker",
-      "Git & GitHub",
-      "Pandas / NumPy",
-    ],
+    tools: ["Git & GitHub", "VS Code", "Azure", "Google Colab", "Apache", "Excel"],
   },
   projects: [
     {
