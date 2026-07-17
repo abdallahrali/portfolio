@@ -1,0 +1,312 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    {\Huge \scshape Ramadan Abdallah} \\ \vspace{1pt}
+    Cairo, Egypt \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ +20 101 927 6646 ~ \href{mailto:abdoram998@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{no6973339@gmail.com}} ~ 
+    % \href{https://www.linkedin.com/in/abdallah-ramadan-b45913353/}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/abdallahrali}}  ~
+    % \href{https://github.com/}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/username}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section*{Summary}
+\noindent
+Computer Science student with a strong background in algorithms, data structures, and mathematics. Experienced in mentoring, leadership, and competitive programming. Skilled in C++, Python, SQL, Excel, Apache, Azure, debugging, and databases. 
+% Co-founder of the Egypt2USA community supporting 2000+ students in international university applications.
+
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Helwan University}{Expected Graduation, June 2028}
+      {Bachelor of Computer Science}{Cairo}
+      \resumeItemListStart
+        \resumeItem{\textbf{Relevant Coursework:} Computing in C, Data Structures, Statistics and Applications, Discrete Mathematics}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%------RELEVANT COURSEWORK-------
+% \section{Relevant Coursework}
+%     %\resumeSubHeadingListStart
+%         \begin{multicols}{4}
+%             \begin{itemize}[itemsep=-5pt, parsep=3pt]
+%                 \item\small Data Structures
+%                 \item Software Methodology
+%                 \item Algorithms Analysis
+%                 \item Database Management
+%                 \item Artificial Intelligence
+%                 \item Internet Technology
+%                 \item Systems Programming
+%                 \item Computer Architecture
+%             \end{itemize}
+%         \end{multicols}
+%         \vspace*{2.0\multicolsep}
+    %\resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    % \resumeSubheading
+    %   {DEPI program}{June 2025 -- January 2026}
+    %   {Data Engineer Intern}{Giza, Hybrid}
+    %   \resumeItemListStart
+    %     \resumeItem{Completed a 6-month government-sponsored internship focused on building scalable data pipelines, big data processing, and deployment on Microsoft Azure.}
+    %     \resumeItem{Designed and deployed 2 ETL/ELT pipelines using \textbf{Azure Data Factory and Apache Airflow}, processing over \textbf{500,000 rows} of structured and semi-structured data.}
+    %     \resumeItem{Automated data ingestion and transformation workflows with \textbf{Python}, reducing manual intervention by \textbf{90\%} and enabling daily scheduled runs.}
+    %     \resumeItem{Queried and optimized datasets in \textbf{Azure Synapse Analytics and MySQL}, improving query performance by up to \textbf{65\%} through indexing and partitioning.}
+    %     \resumeItem{Implemented monitoring and error handling for data pipelines, achieving \textbf{90\% success rate} in test runs across multiple scenarios.}
+    %     \resumeItem{Completed a team-based capstone project simulating a real-world data engineering workflow with CI/CD deployment and AI-powered transformations.}
+    %   \resumeItemListEnd
+    \resumeSubheading
+  {DEPI Program}{June 2025 -- present}
+  {Data Engineer Intern}{Giza, Hybrid}
+  \resumeItemListStart
+    \resumeItem{Ongoing 6-month government-sponsored internship focusing on scalable data pipelines, big data processing, and deployment on Microsoft Azure.}
+    \resumeItem{Currently designing and deploying ETL/ELT pipelines using \textbf{Azure Data Factory, Apache Airflow, and PySpark}, processing over \textbf{500,000 rows} of structured and semi-structured data.}
+    \resumeItem{Building data ingestion and transformation workflows in \textbf{Python} (\textbf{Pandas, NumPy}) and automating daily scheduled runs, reducing manual intervention by \textbf{90\%}.}
+    \resumeItem{Developing and optimizing SQL queries in \textbf{Azure Synapse Analytics and MySQL}, improving query performance by up to \textbf{65\%} through indexing and partitioning.}
+    \resumeItem{Implementing monitoring, logging, and error handling for pipelines, achieving a \textbf{90\% success rate} in multi-scenario test runs.}
+    \resumeItem{Collaborating on a team-based capstone project simulating a real-world data engineering workflow with CI/CD deployment and AI-powered transformations.}
+  \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Food Recipes Website} $|$ \emph{HTML, CSS, JavaScript, Git}}{May 2025}
+          \resumeItemListStart
+            \resumeItem{Built a responsive food recipes site with homepage, filters, search, and recipe detail views.}
+            \resumeItem{Implemented login and favorites using Local Storage for 50+ test users.}
+            \resumeItem{Optimized filter/search to respond in under 150ms for 200+ recipes.}
+            \resumeItem{Collaborated with 4 peers via Git, resolving 20+ pull requests.}
+          \resumeItemListEnd
+          \vspace{-13pt}  
+      \resumeProjectHeading
+          {\textbf{Automated Student PDF Extractor} $|$ \emph{Python, Requests, PyMuPDF, Pandas, SQL}}{June 2025}
+          \resumeItemListStart
+            \resumeItem{Built a script to scrape and download 3000+ student PDFs from the website.}
+            \resumeItem{Parsed both Arabic and English PDFs with 100\% accuracy using PyMuPDF and regex logic.}
+            \resumeItem{Extracted data into a normalized database with 2 tables: \texttt{students} and \texttt{performance\_metrics}.}
+            \resumeItem{Automated calculations for trends, academic level, and performance insights.}
+          \resumeItemListEnd
+          \vspace{-13pt}  
+    \resumeProjectHeading
+          {\textbf{Autonomous Pest \& Fungus Detection Farming System} $|$ \emph{Arduino, C++, Sensors, Soilless Farming}}{April 2024}
+          \resumeItemListStart
+            \resumeItem{Designed and built an automated pesticide spraying system for sustainable soilless farming using Arduino.}
+            \resumeItem{Detected fungal growth conditions via soil moisture $>$ 80\% and temperature in the range 15--20\,°C.}
+            \resumeItem{Activated pumps to spray eco-friendly neem oil pesticide based on motion, moisture, and temperature sensors.}
+            \resumeItem{Saved over 60\% of water compared to traditional farming and eliminated 84\% of pests in trials.}
+            \resumeItem{Achieved fast detection response times: 2.3s (fungi) and 4.2s (pests) with over 81\% moisture accuracy.}
+          \resumeItemListEnd
+          % \vspace{-13pt}
+    
+    % \resumeProjectHeading
+    %       {\textbf{Gym Reservation Bot} $|$ \emph{Python, Selenium, Google Cloud Console}}{May 2025}
+    %       \resumeItemListStart
+    %         \resumeItem{Developed an automatic bot using Python and Google Cloud Console to register myself for a timeslot at my school gym.}
+    %         \resumeItem{Implemented Selenium to create an instance of Chrome in order to interact with the correct elements of the web page.}
+    %         \resumeItem{Created a Linux virtual machine to run on Google Cloud so that the program is able to run everyday from the cloud.}
+    %         \resumeItem{Used Cron to schedule the program to execute automatically at 11 AM every morning so a reservation is made for me.}
+    %       \resumeItemListEnd
+    %       \vspace{-13pt}
+    %   \resumeProjectHeading
+    %       {\textbf{Ticket Price Calculator App} $|$ \emph{Java, Android Studio}}{November 2020}
+    %       \resumeItemListStart
+    %         \resumeItem{Created an Android application using Java and Android Studio to calculate ticket prices for trips to museums in NYC.}
+    %         \resumeItem{Processed user inputted information in the back-end of the app to return a subtotal price based on the tickets selected.}
+    %         \resumeItem{Utilized the layout editor to create a UI for the application in order to allow different scenes to interact with each other.}
+    %       \resumeItemListEnd 
+    %       \vspace{-13pt}
+    %       \resumeProjectHeading
+    %       {\textbf{Transaction Management GUI} $|$ \emph{Java, Eclipse, JavaFX}}{October 2020}
+    %       \resumeItemListStart
+    %         \resumeItem{Designed a sample banking transaction system using Java to simulate the common functions of using a bank account.}
+    %         \resumeItem{Used JavaFX to create a GUI that supports actions such as creating an account, deposit, withdraw, list all acounts, etc.}
+    %         \resumeItem{Implemented object-oriented programming practices such as inheritance to create different account types and databases.}
+    %       \resumeItemListEnd 
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, C++, C, HTML/CSS, JavaScript, SQL} \\
+     \textbf{Developer Tools}{: VS Code, Git, GitHub, Excel, Google Colab} \\
+     \textbf{Technologies/Libraries}{: Azure, Apache, PyMuPDF, Pandas, Requests, Arduino, Regex} \\
+     \textbf{Soft Skills}{: Team Collaboration, Communication, Critical Thinking, Time Management, Leadership, Attention to Detail} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+%-----------PROGRAMMING SKILLS for future-----------
+% \section{Technical Skills}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Languages}{: Python, Java, C, HTML/CSS, JavaScript, SQL} \\
+%      \textbf{Technologies/Frameworks}{: Azure, Apache, Linux, WordPress, Git/GitHub, JUnit, OOP} \\
+%      \textbf{Tools}{: VS Code, Eclipse, Android Studio, Excel, Google Cloud Platform} \\
+%      \textbf{CS Fundamentals}{: Data Structures and Algorithms, Databases, Debugging, Problem Solving, OOP} \\
+%      \textbf{Libraries}{: Pandas, Matplotlib, PyMuPDF, Requests} \\
+%      \textbf{Soft Skills}{: Teamwork, Communication, Time Management, Critical Thinking, Leadership, Attention to Detail} \\
+%     }}
+%  \end{itemize}
+%  \vspace{-16pt}
+
+%-----------INVOLVEMENT---------------
+\section{Leadership / Extracurricular}
+    \resumeSubHeadingListStart
+        \resumeSubheading{Math and Physics Club – STEM High School}{January 2023 -- September 2023}{Calculus Instructor and Mentor}{6th of October City, Egypt}
+        \resumeItemListStart
+            \resumeItem{Instructed 45 sophomore students in Calculus as a foundation for Physics, delivering 2 sessions and 1 homework assignment per week for over 35 weeks.}
+            \resumeItem{Led lessons in core Physics topics including Mechanics and Electricity after establishing Calculus fundamentals.}
+            \resumeItem{Guided students to achieve top 3 national ranks in the Online Physics Brawl and top placements in IPhR (2nd, 5th, and 8th) and a Bronze medal in the BPhO Computational Project.}
+            \resumeItem{Mentees also earned top ranks in Egypt \& Africa in Purple Comet! Math Meet, IAAC, and IYMC competitions.}
+        \resumeItemListEnd
+    \resumeSubheading{Egypt2USA Discord Community}{June 2023 -- September 2024}{Co-founder and Student Mentor}{Remote}
+        \resumeItemListStart
+            \resumeItem{Co-founded a supportive Discord community with over 2000 members to guide Egyptian students applying to U.S. and international universities.}
+            \resumeItem{Led initiatives to share resources and advice on applications, financial aid, scholarships, essays, interviews, and standardized test preparation.}
+            \resumeItem{Facilitated discussions, connected students with alumni, and maintained continuous support to strengthen motivation and readiness.}
+            % \resumeItem{Recognized by teachers with recommendation letters for leadership, communication, and mentorship in supporting student success.}
+        \resumeItemListEnd
+        
+    \resumeSubHeadingListEnd
+
+
+
+\end{document}
